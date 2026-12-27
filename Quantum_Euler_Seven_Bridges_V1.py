@@ -51,9 +51,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_2994.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_plus_1750.csv"),
+    Path("/data/loto7_4744_k103.csv"),
+    Path("/data/loto7_4744_k103_loto_2994.csv"),
+    Path("/data/loto7_4744_k103_loto_plus_1750.csv"),
 )
 
 
@@ -3829,17 +3829,17 @@ Dynamic Multigraph | Seven-Edge Joint Distribution
 loto7_4744_k103.csv
 VALIDACIJA | NLL 16.54862145
 TEST       | NLL 16.54845723
-NEXT       | 03 19 21 23 28 30 34
+NEXT       | 03 x 21 y 28 z 34
 
 loto7_4744_k103_loto_2994.csv
 VALIDACIJA | NLL 16.54872099
 TEST       | NLL 16.54853103
-NEXT       | 10 16 19 20 23 25 27
+NEXT       | 10 x 19 y 23 z 27
 
 loto7_4744_k103_loto_plus_1750.csv
 VALIDACIJA | NLL 16.54877350
 TEST       | NLL 16.54897346
-NEXT       | 09 10 13 15 16 18 28
+NEXT       | 09 x 13 y 16 z 28
 
 ==================================================================
 """
